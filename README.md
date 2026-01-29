@@ -13,4 +13,4 @@ This analysis examines customer retention behavior across the T-Care lifecycle f
 
 6. For data visualization and analysis, PostgreSQL is connected to Power BI to build dashboards that analyze key workshop business metrics.
    
-   ![Alt text atau deskripsi gambar](https://github.com/budds98/Workshop-Service-Retention-Monitoring-Dashboard/blob/main/power-bi.jpg)
+   ![Alt text atau deskripsi gambar](SQL-to-PowerBI.jpg)
