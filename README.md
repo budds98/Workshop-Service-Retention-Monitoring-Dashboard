@@ -1,5 +1,5 @@
-# Workshop-Service-Retention-Monitoring-Dashboard
-The Workshop Service Retention Dashboard was developed to monitor customer return behavior and invitation campaign effectiveness under Toyota’s T-Care periodic maintenance program, which provides free labor and parts for 7 scheduled service cycles. Below are the end-to-end project technical details:
+# Retention-Decay-Across-TCare-Lifecycle
+This analysis examines customer retention behavior across the T-Care lifecycle for an automotive aftersales program, using service-stage progression (1st/1k to 7th/60k) rather than calendar time to ensure insights are behavior-driven. Below are the end-to-end project technical details:
 
 1. Unit entry data from each branch workshop is downloaded from the Dealer Management System. The data is then cleaned using Power Query in Microsoft Excel, including date standardization, removal of unnecessary rows and columns, and merging all files into a single dataset called revenue_gr.
 
